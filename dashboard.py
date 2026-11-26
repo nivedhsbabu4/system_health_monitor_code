@@ -1,6 +1,6 @@
 # dashboard.py
 # Job: the actual window the user sees - shows live cpu/ram/disk stats
-# - Ameer
+# - NIVEDH
 
 import tkinter as tk
 from tkinter import ttk
