@@ -1,6 +1,6 @@
 # disk_module.py
 # Job: get disk space per partition + read/write speed
-# Author: Muhammad Anzil
+# Author: NIVEDH
 
 import time
 import psutil
