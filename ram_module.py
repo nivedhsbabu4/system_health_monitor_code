@@ -1,6 +1,6 @@
 # ram_module.py
 # Job: get RAM and swap memory stats in MB
-# By: Ajal
+# By: NIVEDH
 
 import psutil
 
