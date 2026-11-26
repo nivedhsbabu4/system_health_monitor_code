@@ -1,6 +1,6 @@
 # cpu_module.py
 # Job: get CPU stats (usage, per-core usage, speed, cores, temperature)
-# Written by: Riju
+# Written by: NIVEDH
 
 import psutil
 
